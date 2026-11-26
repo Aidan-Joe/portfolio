@@ -56,7 +56,7 @@
                 View Work
                 <span class="material-symbols-outlined text-[15px]">arrow_downward</span>
             </a>
-            <a href="{{ asset('assets/cv-aidan-joe.pdf') }}" download
+            <a href="{{ asset('assets/Aidan-Rabbihafiz-Joe-CV-Resume.pdf') }}" download="Aidan-Rabbihafiz-Joe-CV-Resume.pdf" target="_blank"
                class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition shadow-[0_0_20px_rgba(29,78,216,.25)]">
                 Resume
                 <span class="material-symbols-outlined text-[15px]">download</span>
